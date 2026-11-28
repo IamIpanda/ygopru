@@ -170,6 +170,7 @@ fn force_include(build: &mut cc::Build, header: &Path) {
 fn compile_lua(root: &Path, lua_dir: &Path) {
     let mut build = cc::Build::new();
     configure(&mut build, root, lua_dir);
+    build.define("LUA_USE_LONGJMP", None);
     for entry in glob(lua_dir.join("*.c").to_str().unwrap()).unwrap() {
         let path = entry.unwrap();
         let filename = path.file_name().unwrap().to_str().unwrap();

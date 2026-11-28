@@ -1,6 +1,6 @@
 [submodule "ygopro-core-wrapper/core/official"]
 	path = ygopro-core-wrapper/core/official
-	url = https://github.com/mycard/ygopro-core
+	url = https://github.com/Fluorohydride/ygopro-core
 [submodule "ygopro-core-wrapper/lua/5.5.1"]
 	path = ygopro-core-wrapper/lua/5.5.1
 	url = https://github.com/lua/lua

@@ -2099,7 +2099,7 @@ dependencies = [
 
 [[package]]
 name = "ygopro-core-wrapper"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "cc",
  "glob",
